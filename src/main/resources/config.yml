@@ -1,0 +1,11 @@
+integrations:
+  sapvp:
+    enabled: true
+    base-url: "https://www.sapvp.com/api"
+    refresh-seconds: 900
+    overwrite-manual: false
+  mctiers:
+    enabled: false
+  pvphq:
+    enabled: false
+players: {}
