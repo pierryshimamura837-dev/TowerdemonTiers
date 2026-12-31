@@ -1,0 +1,19 @@
+name: TowerdemonTiers
+version: 1.0.0
+main: br.com.towerdemon.tiers.TowerdemonTiers
+api-version: '1.21.11'
+author: Towerdemon
+commands:
+  tiers:
+    description: Abre os tiers de um jogador
+    usage: /tiers [player]
+    permission: towerdemon.tiers.use
+  tierset:
+    description: Define ou remove um tier
+    usage: /tierset <tier|clear> <modo> <player>
+    permission: towerdemon.tiers.admin
+permissions:
+  towerdemon.tiers.use:
+    default: true
+  towerdemon.tiers.admin:
+    default: op
